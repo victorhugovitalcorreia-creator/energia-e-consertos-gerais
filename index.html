@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moisaniel Energia - Serviços Elétricos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Moisaniel Energia</h1>
+            <p>Especialistas em montagem, manutenção e soluções elétricas.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="servicos" class="grid-servicos">
+            
+            <div class="card">
+                <div class="card-info">
+                    <h3>Motores de Portões</h3>
+                    <p>Montagem técnica e configuração de centrais.</p>
+                    <span class="preco">R$ 250,00</span>
+                </div>
+                <button class="btn-whatsapp" onclick="solicitarServico('Montagem de Motor de Portão', '250,00')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+            <div class="card">
+                <div class="card-info">
+                    <h3>Máquinas de Lavar</h3>
+                    <p>Reparos em placas, motores e bombas d'água.</p>
+                    <span class="preco">R$ 150,00</span>
+                </div>
+                <button class="btn-whatsapp" onclick="solicitarServico('Manutenção em Máquina de Lavar', '150,00')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Energia Básica</h3>
+                <p>Instalação de tomadas, interruptores e chuveiros.</p>
+                <span class="preco">R$ 80,00</span>
+                <button class="btn-whatsapp" onclick="solicitarServico('Energia Básica', '80,00')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Energia Média</h3>
+                <p>Quadro de distribuição e fiação geral de residências.</p>
+                <span class="preco">R$ 400,00</span>
+                <button class="btn-whatsapp" onclick="solicitarServico('Energia Média', '400,00')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Geladeiras e Freezers</h3>
+                <p>Troca de motor e carga de gás refrigerante.</p>
+                <span class="preco">R$ 200,00</span>
+                <button class="btn-whatsapp" onclick="solicitarServico('Geladeira/Freezer', '200,00')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>serviços personalizados</h3>
+                <p>Consertos de bobinas e rolamentos.</p>
+                <span class="preco">R$ a combinar</span>
+                <button class="btn-whatsapp" onclick="solicitarServico('Servicos Personalizados', 'a combinar')">
+                    Solicitar Orçamento
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Moisaniel Energia - "aquele amigo de todas as horas "</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
